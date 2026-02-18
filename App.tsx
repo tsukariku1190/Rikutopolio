@@ -11,6 +11,7 @@ import {
   Award,
   Briefcase,
   Zap,
+  Github,
 } from 'lucide-react';
 
 const App: React.FC = () => {
@@ -137,8 +138,8 @@ const App: React.FC = () => {
              </div>
           </TiltCard>
 
-          {/* Block 5: Hardware (Compact) - Moved here to pair with Sports on mobile */}
-          <TiltCard index={4} className="col-span-1 min-h-[160px]">
+          {/* Block 4: Hardware (Compact) - Moved here to pair with Sports on mobile */}
+          <TiltCard index={3} className="col-span-1 min-h-[160px]">
              <div className="flex items-center gap-2 mb-2">
                <Zap className="w-4 h-4 text-orange-400" />
                <h3 className="font-bold text-sm md:text-lg">Hardware</h3>
@@ -152,8 +153,8 @@ const App: React.FC = () => {
              </div>
           </TiltCard>
 
-          {/* Block 8: Job (Compact) */}
-           <TiltCard index={7} className="col-span-1 min-h-[160px]">
+          {/* Block 5: Job (Compact) */}
+           <TiltCard index={4} className="col-span-1 min-h-[160px]">
              <div className="flex items-center justify-between mb-2">
                <h3 className="font-bold text-sm md:text-lg">バイト</h3>
                <Briefcase className="w-4 h-4 text-green-400" />
@@ -169,8 +170,33 @@ const App: React.FC = () => {
              </div>
           </TiltCard>
 
-          {/* Block 6: Data Science (Wide) */}
-          <TiltCard index={5} className="col-span-2 min-h-[160px]">
+          {/* Block 6: GitHub (Compact) - Moved here to be next to Job */}
+          <TiltCard index={5} className="col-span-1 min-h-[160px] hover:border-white/30 transition-colors">
+            <a 
+              href="https://github.com/tsukariku1190" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex flex-col h-full"
+            >
+               <div className="flex items-center justify-between mb-4">
+                 <h3 className="font-bold text-sm md:text-lg">GitHub</h3>
+                 <Github className="w-4 h-4 text-white" />
+               </div>
+               
+               <div className="flex-1 flex flex-col items-center justify-center gap-2">
+                 <div className="p-3 bg-white/5 rounded-full border border-white/10 group-hover:bg-white/10 transition-colors">
+                    <Github size={32} className="text-gray-200" />
+                 </div>
+                 <div className="flex items-center gap-1 text-[10px] text-gray-400 bg-white/5 px-2 py-1 rounded-full">
+                    <span>View Profile</span>
+                    <span className="text-xs">↗</span>
+                 </div>
+               </div>
+            </a>
+          </TiltCard>
+
+          {/* Block 7: Data Science (Wide) */}
+          <TiltCard index={6} className="col-span-2 min-h-[160px]">
              <div className="flex items-center gap-2 mb-2">
                <Database className="w-4 h-4 text-purple-400" />
                <h3 className="font-bold text-sm md:text-lg">データサイエンス</h3>
@@ -186,8 +212,8 @@ const App: React.FC = () => {
              </div>
           </TiltCard>
 
-          {/* Block 4: Software (Tall) */}
-          <TiltCard index={3} className="col-span-1 md:row-span-2 group min-h-[280px]">
+          {/* Block 8: Software (Tall) */}
+          <TiltCard index={7} className="col-span-1 md:row-span-2 group min-h-[280px]">
              <div className="flex items-center gap-2 mb-3">
                <Code2 className="w-4 h-4 md:w-5 md:h-5 text-blue-400" />
                <h3 className="font-bold text-sm md:text-lg">Software</h3>
@@ -205,8 +231,8 @@ const App: React.FC = () => {
              </div>
           </TiltCard>
 
-          {/* Block 7: Certifications (Wide on mobile or compacted into 1 col) - chose 1 col tall */}
-          <TiltCard index={6} className="col-span-1 md:col-span-1 lg:col-span-1 md:row-span-1 min-h-[160px]">
+          {/* Block 9: Certifications (Wide on mobile or compacted into 1 col) - chose 1 col tall */}
+          <TiltCard index={8} className="col-span-1 md:col-span-1 lg:col-span-1 md:row-span-1 min-h-[160px]">
              <div className="flex items-center gap-2 mb-3">
                <Award className="w-4 h-4 text-red-400" />
                <h3 className="font-bold text-sm md:text-lg">資格</h3>
